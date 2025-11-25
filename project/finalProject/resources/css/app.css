@@ -5,6 +5,13 @@
 }
 
 @plugin 'daisyui/theme' {
-    name: "corporate";
+    name: "synthwave";
     --color-primary: hsl(299, 100%, 47%);
+
+    --color-error: hsl(97, 96%, 58%);
+
+    /* --color-neutral: hsl(44, 66%, 52%);
+    ----color-base-100: hsl(44, 66%, 52%); */
+
+
 }

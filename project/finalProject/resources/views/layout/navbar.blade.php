@@ -1,4 +1,4 @@
-<div class="navbar bg-base-100 shadow-sm bg-base-200">
+<div class="navbar bg-base-100 shadow-sm bg-base-300">
   <div class="navbar-start">
     <div class="dropdown">
       <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
@@ -6,7 +6,7 @@
       </div>
       <ul
         tabindex="-1"
-        class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+        class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow bg-red-500">
         <li><a>Item 1</a></li>
         <li>
           <a>Parent</a>
@@ -21,12 +21,12 @@
     <a class="btn btn-ghost text-xl">daisyUI</a>
   </div>
   <div class="navbar-center hidden lg:flex">
-    <ul class="menu menu-horizontal px-1">
+    <ul class="menu menu-horizontal px-1 ">
       <li><a>Item 1</a></li>
       <li>
         <details>
           <summary>Parent</summary>
-          <ul class="p-2">
+          <ul class="p-2 border-1 border-base-300 bg-base-200">
             <li><a>Submenu 1</a></li>
             <li><a>Submenu 2</a></li>
           </ul>
