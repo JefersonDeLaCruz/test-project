@@ -1,0 +1,10 @@
+@import 'tailwindcss';
+
+@plugin 'daisyui' {
+    themes: synthwave, light --default, dark --prefersdark, corporate;
+}
+
+@plugin 'daisyui/theme' {
+    name: "corporate";
+    --color-primary: hsl(299, 100%, 47%);
+}
